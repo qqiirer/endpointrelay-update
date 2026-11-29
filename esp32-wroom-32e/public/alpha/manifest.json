@@ -1,14 +1,23 @@
 {
   "schemaVersion": 1,
   "channel": "alpha",
-  "latest": "firmware-alpha-1.0.0.2.bin",
+  "latest": "firmware-alpha-1.0.0.3.bin",
   "builds": [
+    {
+      "version": "alpha-1.0.0.3",
+      "file": "firmware-alpha-1.0.0.3.bin",
+      "size": 1270304,
+      "sha256": "8c983f92f124d089926c32d60134eca6aae10a06988d3911c84a756ea1da4a24",
+      "datetime": "2026-11-29 23:08:29",
+      "notes": "",
+      "available": true
+    },
     {
       "version": "alpha-1.0.0.2",
       "file": "firmware-alpha-1.0.0.2.bin",
       "size": 1270304,
-      "sha256": "7f6111612e194a07d08197129125c6b0ec310503adec377b6b98b4f64e5e687a",
-      "datetime": "2026-11-29 22:26:09",
+      "sha256": "2de4addf23f7901a64be513e0995bfe86f2e4c3ffc0650a935a6820eac77dca7",
+      "datetime": "2026-11-29 23:07:00",
       "notes": "",
       "available": true
     },
@@ -16,8 +25,8 @@
       "version": "alpha-1.0.0.1",
       "file": "firmware-alpha-1.0.0.1.bin",
       "size": 1270304,
-      "sha256": "9cdef164a30b99ef2875675aaea8a6c34c3170f348b6ac6af261b0f5b43339d7",
-      "datetime": "2026-11-29 00:13:57",
+      "sha256": "0e856516a88b6a59007b65430475703f0e6b72a18416793f8750e5959e857c43",
+      "datetime": "2026-11-29 23:01:49",
       "notes": "",
       "available": true
     },
